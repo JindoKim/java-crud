@@ -1,0 +1,32 @@
+plugins {
+    id 'java'
+}
+
+group = 'org.example'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation platform('org.junit:junit-bom:5.10.0')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+    // Source: https://mvnrepository.com/artifact/com.mysql/mysql-connector-j
+    implementation("com.mysql:mysql-connector-j:8.3.0")
+    // Source: https://mvnrepository.com/artifact/com.zaxxer/HikariCP
+    implementation("com.zaxxer:HikariCP:5.1.0")
+
+    // 1. 추상 인터페이스 (이미 추가하신 것)
+    implementation("org.slf4j:slf4j-api:2.0.17")
+    // 2. 실제 로그를 출력해줄 단순 구현체 (이게 핵심입니다!)
+    implementation("org.slf4j:slf4j-simple:2.0.17")
+
+
+
+}
+
+test {
+    useJUnitPlatform()
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+
+    <entry key="selectEmpById">
+        SELECT
+            *
+        FROM EMPLOYEE
+        WHERE EMP_ID = ?
+    </entry>
+    <entry key="selectAll">
+        SELECT
+        *
+        FROM EMPLOYEE
+    </entry>
+    <entry key="chun01">
+        select DEPARTMENT_NAME, CATEGORY from tb_department;
+    </entry>
+</properties>
